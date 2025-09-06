@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  height: 100dvh;
+  background-color: hsl(28, 51%, 7.5%);
+}
